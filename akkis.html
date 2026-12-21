@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Akkis Katta Cafe</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #160e09;
+    color: white;
+}
+
+/* NAVBAR */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #20140e;
+}
+
+.logo {
+    color: #e9ad56;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #e9ad56;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.65),
+                    rgba(0,0,0,0.65)),
+    url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    color: #f2bd70;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d99a45;
+    color: #1c1009;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* ABOUT */
+
+.about {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.about h2,
+.menu h2,
+.contact h2 {
+    font-size: 36px;
+    color: #e9ad56;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: #ddd;
+    font-size: 17px;
+}
+
+/* MENU */
+
+.menu {
+    padding: 70px 8%;
+    text-align: center;
+    background: #24170f;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #352317;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #f2bd70;
+    padding: 18px 10px 8px;
+}
+
+.card p {
+    color: #ddd;
+    padding: 0 10px 20px;
+}
+
+/* CONTACT */
+
+.contact {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px;
+    color: #ddd;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+
+footer {
+    background: #090604;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 500px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+    <div class="logo">☕ Akkis Katta</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Welcome to Akkis Katta Cafe</h1>
+
+        <p>
+            Good Food, Good Mood!
+            Enjoy delicious food, amazing coffee
+            and unforgettable moments with friends.
+            Your favourite place to relax and enjoy.
+        </p>
+
+        <a href="#menu" class="btn">
+            Explore Our Menu
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h2>About Our Cafe</h2>
+
+    <p>
+        Akkis Katta Cafe is a perfect place to enjoy
+        tasty food, refreshing beverages and beautiful
+        moments with friends and family.
+
+        We believe in serving happiness with every cup
+        of coffee and every delicious bite.
+    </p>
+
+</section>
+
+<!-- MENU -->
+
+<section class="menu" id="menu">
+
+    <h2>Our Special Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Coffee">
+            <h3>Hot Coffee</h3>
+            <p>Fresh and refreshing coffee</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="Cold Coffee">
+            <h3>Cold Coffee</h3>
+            <p>Chilled and creamy coffee</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=600" alt="Burger">
+            <h3>Burger</h3>
+            <p>Delicious and crispy burger</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pizza">
+            <h3>Pizza</h3>
+            <p>Cheesy and tasty pizza</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2>Visit Akkis Katta Cafe</h2>
+
+    <p>Come with your friends and enjoy your favourite food!</p>
+
+    <p>📍 Address: Add Your Cafe Address</p>
+
+    <p>📞 Phone: Add Your Contact Number</p>
+
+    <a href="https://wa.me/" class="btn">
+        Contact Us
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2026 Akkis Katta Cafe | All Rights Reserved</p>
+
+    <p>Good Food ❤️ Good Mood</p>
+
+</footer>
+
+</body>
+</html>
