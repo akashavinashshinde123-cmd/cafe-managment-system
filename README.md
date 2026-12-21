@@ -15,6 +15,7 @@ food menus and customer orders.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-uxDvEh42_raC5iUzW1NEmzRnPsOXefV9mmNojHv1YA&s=10)
 
 - Coffee
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnHoF_YlXd3j-QR8dHzoxUt5cbswW3f_0DBy3a07iRNA&s=10)
 - Cold Coffee
 - Snacks
