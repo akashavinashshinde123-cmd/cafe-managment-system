@@ -1,6 +1,6 @@
 # cafe-managment-system
 # Akkis katta
-![img not found](blob:https://chatgpt.com/7abaf73d-ebe1-4b46-ad11-6375f99be782)
+![img not found]([blob:https://chatgpt.com/7abaf73d-ebe1-4b46-ad11-6375f99be782](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHe5cs9Cw3bj9HTjHSJSYUVFs2d-rvg1I5pVALZHyRQ&s=10))
 ## small headd
 -undorder
 -unorderd
