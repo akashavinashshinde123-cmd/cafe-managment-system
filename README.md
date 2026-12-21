@@ -2,7 +2,7 @@
 # cafe-management-system
 # Akkis Katta Cafe
 
-![Akkis Katta Cafe](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaJ60tQKZNsKujlNbJfqo0IuFQzXhtoN8u1tQycSQlw&s=10)
+![Akkis Katta Cafe](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo_xV0SPwHfWDo8lHzOFXLkSga5tvpwCALT7JYgcCCkQ&s=10)
 
 ## About Project
 Akkis Katta Cafe Management System is a simple
