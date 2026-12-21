@@ -1,14 +1,58 @@
-# cafe-managment-system
-# Akkis katta
-![img not found](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaJ60tQKZNsKujlNbjFqzo0IuFQzXhtoN8u1tQycSQlw&s=10)
-## small headd
--undorder
--unorderd
-1. tea
-2. cofee
-gfjhsgjhflkd/hgoj
-**hgfhegfjhef**
-*hgefjhrwgfjh*
-  
-![img not found](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT9O6Sv-M8DJ_6u3aUvI69oI15j5CegbStYf-icE_-cQ&s=10)
-[google](https://www.google.com/search?sca_esv=36689d9eb504c340&sxsrf=AKL5yDh7hBsJb2LuZG8yKiz3gYgTtjSWzw:1797827385919&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVdbYfq_upmJPcFgYr-v9gSTAIQEOuzyhFqt8W8FJFzaCLMOIrvvQOBshdawRNRQhkz_9uAfMqskkhCywEubICNfWQh5g9u18nVZsaqoanpvrbAnYpijMI7TGPcm1rykkxmZiE2adzKWid-gpTFPE60tfpxeOX0SjhuOoUfraybF8Sg2mbg&q=img&sa=X&ved=2ahUKEwjr2dH11OOYAxXgluEIHbPsB8IQtKgLegQIHxAB&biw=1600&bih=731&dpr=1)
+
+# cafe-management-system
+# Akkis Katta Cafe
+
+![Akkis Katta Cafe](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaJ60tQKZNsKujlNbJfqo0IuFQzXhtoN8u1tQycSQlw&s=10)
+
+## About Project
+Akkis Katta Cafe Management System is a simple
+website designed to manage cafe services,
+food menus and customer orders.
+
+### Our Services
+- Tea
+- Coffee
+- Cold Coffee
+- Snacks
+- Pizza
+- Burger
+
+### Food Menu
+1. Tea
+2. Coffee
+3. Cold Coffee
+4. Sandwich
+5. Pizza
+6. Other
+### Features
+- Online Food Ordering
+- Food Menu Management
+- Customer Management
+- Order Management
+- Contact Information
+
+### Technologies Used
+- HTML
+- CSS
+- JavaScript
+- MySQL
+
+### Project Information
+**Project Name:** Akkis Katta Cafe
+
+**Project Type:** Cafe Management System
+
+**Purpose:** To manage cafe operations easily.
+
+### Special Message
+*Good Food, Good Mood!*
+
+**Welcome to Akkis Katta Cafe!**
+
+### Contact
+- Cafe Name: Akkis Katta
+- Email: akashavinashshindde123@gmail.com
+- Address: pimple gurav
+
+---
+**Thank You for Visiting Akkis Katta Cafe!**
