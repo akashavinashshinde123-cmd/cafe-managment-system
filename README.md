@@ -11,7 +11,7 @@ food menus and customer orders.
 
 ### Our Services
 - Tea
-- 
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-uxDvEh42_raC5iUzW1NEmzRnPsOXefV9mmNojHv1YA&s=10)
 - Coffee
 - Cold Coffee
